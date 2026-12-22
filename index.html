@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en" id="top">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Rahul Halli, computer science student building APIs, background jobs, and real-time apps. Projects, notes, and ways to get in touch.">
+<meta name="theme-color" content="#101E19">
+<link rel="canonical" href="https://rahulscripts.github.io/">
+<title>Rahul Halli | Projects &amp; notes</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23101E19'/%3E%3Cpath d='M12 32h8l5-12 8 24 7-17 4 5h8' fill='none' stroke='%23A8C681' stroke-width='4'/%3E%3C/svg%3E">
+<style>
+:root{color-scheme:dark;--paper:#101E19;--ink:#EDF2DC;--muted:#BDCBB9;--line:#50694F;--accent:#A8C681;--moss:#A8C681;--serif:Georgia,'Times New Roman',serif;--mono:ui-monospace,'Cascadia Code',Consolas,monospace}
+*,*::before,*::after{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:1.04rem/1.65 system-ui,sans-serif}a{color:inherit;text-decoration-thickness:1px;text-underline-offset:4px}a:hover{color:var(--accent)}a:focus-visible{outline:3px solid var(--accent);outline-offset:4px}::selection{color:var(--ink);background:var(--moss)}.wrap{max-width:1120px;width:calc(100% - 88px);margin-inline:auto}.skip{position:absolute;left:16px;top:12px;transform:translateY(-200%);padding:8px;background:var(--paper)}.skip:focus{transform:none;z-index:1}.mono{font:700 .74rem/1.5 var(--mono);letter-spacing:.07em;text-transform:uppercase}.topbar{border-bottom:1px solid var(--line);padding:21px 0;display:flex;justify-content:space-between;align-items:center;gap:16px}.brand{font:700 .9rem var(--mono);text-decoration:none}.brand b{color:var(--accent)}.nav{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:.9rem}.nav a{text-decoration:none}.nav a:hover{text-decoration:underline}.hero{min-height:460px;padding:76px 0 66px;display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);align-items:center;gap:58px}.eyebrow{color:var(--accent);margin:0 0 20px}h1,h2,h3,p{margin-top:0}h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.06}h1{font-size:clamp(3.9rem,8.8vw,7.7rem);letter-spacing:-.078em;margin:0 0 25px;line-height:.95}h1 i{font-weight:400}h2{font-size:clamp(2.1rem,5.3vw,3.4rem);letter-spacing:-.045em;margin:0 0 14px}h3{font-size:2rem;letter-spacing:-.045em;margin:0 0 9px}.lede{max-width:44ch;margin-bottom:20px;color:var(--muted)}.links{display:flex;flex-wrap:wrap;gap:9px 22px;font-weight:700;font-size:.91rem}.hero-art{min-width:0;background:var(--ink);color:var(--paper);margin:0;padding:20px 20px 17px;border:1px solid var(--ink);box-shadow:7px 7px 0 var(--moss)}.art-top,.art-foot{display:flex;justify-content:space-between;gap:8px;align-items:center}.light{display:inline-block;background:var(--moss);width:7px;height:7px;border-radius:50%;margin-right:7px;vertical-align:1px}.signal{display:block;width:100%;height:auto;margin:15px 0 10px}.art-foot{color:#BDCBB9}.art-foot span:last-child{color:var(--moss)}.section{padding:39px 0 48px;border-top:1px solid var(--line)}.section-id{color:var(--accent);margin:0 0 12px}.section-head{margin-bottom:20px}.section-head p:last-child{margin:0;color:var(--muted)}.projects{border-top:1px solid var(--line)}.project{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:18px;padding:24px 0;border-bottom:1px solid var(--line);align-items:start}.project .number{padding-top:7px;color:var(--accent)}.project p{color:var(--muted);max-width:62ch;margin:0 0 10px}.project a{font-weight:700;font-size:.9rem;margin-top:4px}.tags{color:var(--muted);display:block;font-weight:550}.pair{display:grid;grid-template-columns:1.15fr 1fr;gap:54px}.pair p:not(.section-id){color:var(--muted);max-width:55ch;margin:0 0 12px}.pair strong{color:var(--ink)}.note{border-left:3px solid var(--moss);padding-left:20px}.foot{border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 0 24px;color:var(--muted)}
+@media(max-width:740px){.wrap{width:calc(100% - 40px)}.hero{grid-template-columns:1fr;gap:32px;padding:46px 0 44px;min-height:0}.hero-art{max-width:440px;width:calc(100% - 7px)}.pair{grid-template-columns:1fr;gap:28px}.project{grid-template-columns:28px minmax(0,1fr);gap:8px 12px}.project a{grid-column:2;margin-top:0}.section{padding:30px 0 34px}.nav{gap:6px 12px}.topbar{padding:15px 0}}@media(max-width:360px){.wrap{width:calc(100% - 30px)}.brand{font-size:.72rem}.nav{font-size:.77rem}h1{font-size:3.5rem}.art-top,.art-foot{font-size:.65rem}}
+
+/* Greenpath: solid ink and hand-drawn leaves. */
+.hero-art{background:#172A21;color:var(--ink);border-color:#50694F;box-shadow:7px 7px 0 #243C2D}
+.art-foot{color:var(--muted)}
+.section{position:relative}
+.section::before{content:"";position:absolute;top:-11px;right:0;width:51px;height:21px;pointer-events:none;background:var(--paper) url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2237%22%20height%3D%2220%22%20viewBox%3D%220%200%2037%2020%22%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23A8C681%22%20stroke-width%3D%221.15%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M2%2017C13%2017%2024%2010%2034%203M9%2016Q7%208%2012%204q5%206-1%2011m9-4q-1-6%205-8%201%204-3%207M14%2015q10-2%2013%201-7%204-15%201m15-10q4-5%208-4%201%204-8%204%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E") right center/37px 20px no-repeat}
+.topbar{border-color:var(--line)}
+::selection{color:var(--paper);background:var(--accent)}
+/* The native cursor keeps its precise tip while the click effect is decorative. */
+@media (hover:hover) and (pointer:fine) and (forced-colors:none){
+  :root{--nail-cursor:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2224%22%20height%3D%2224%22%20viewBox%3D%220%200%2024%2024%22%3E%3Cpath%20fill%3D%22%23EDF2DC%22%20stroke%3D%22%23101E19%22%20stroke-width%3D%221.5%22%20stroke-linejoin%3D%22round%22%20d%3D%22M3%203l6%202%208%209%202-1%202%202-3%203%203%203-2%202-3-3-2%202-2-2%201-2-9-9z%22%2F%3E%3Cpath%20d%3D%22M6%206l9%209%22%20fill%3D%22none%22%20stroke%3D%22%2364844D%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fsvg%3E") 3 3;cursor:var(--nail-cursor),auto}
+  :is(a,button,[role="button"],summary,label[for]){cursor:var(--nail-cursor),pointer}
+}
+.nail-slash{position:fixed;left:0;top:0;z-index:100;pointer-events:none;width:64px;height:64px;overflow:visible;color:#e7f5c7}
+/* Parent SVG translation pins (0,0) over the grip; only the inner group rotates. */
+.nail-slash .swing{transform-box:view-box;transform-origin:0 0;animation:nail-swing 390ms cubic-bezier(.2,.64,.29,1) both}
+.nail-slash .arc{animation:nail-arc 390ms ease-out both}
+@keyframes nail-swing{0%{transform:rotate(0deg);opacity:1}60%{opacity:1}100%{transform:rotate(-96deg);opacity:0}}
+@keyframes nail-arc{0%{opacity:0}30%{opacity:.86}100%{opacity:0}}
+@media (prefers-reduced-motion:reduce),(forced-colors:active){.nail-slash{display:none}}
+@media (forced-colors:active){.section::before{display:none}.hero-art{border:1px solid CanvasText;box-shadow:none}}
+.footer-quote{font:italic 1rem/1.4 var(--serif);letter-spacing:0;text-transform:none;color:var(--ink)}
+.foot>a{flex:none}
+@media(max-width:420px){.footer-quote{display:block;padding-top:3px}}
+
+/* The image stays separate from text; the tint blends it into the page. */
+body{overflow-x:clip;container-type:inline-size}
+.hero{position:relative;isolation:isolate;min-height:540px}
+.hero-backdrop{position:absolute;z-index:-1;inset-block:0;left:50%;width:100vw;width:100cqw;transform:translateX(-50%);overflow:hidden;pointer-events:none;mask-image:linear-gradient(to bottom,transparent,#000 14%,#000 87%,transparent)}
+.hero-backdrop svg{display:block;width:100%;height:100%}
+.hero-backdrop::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgb(16 30 25/.70) 0%,rgb(16 30 25/.69) 38%,rgb(16 30 25/.52) 58%,rgb(16 30 25/.60) 100%)}
+@media(max-width:740px){.hero{min-height:0;gap:80px}.hero-backdrop{bottom:146px}.hero-backdrop::after{background:linear-gradient(to bottom,rgb(16 30 25/.70) 0%,rgb(16 30 25/.70) 70%,rgb(16 30 25/.52) 100%)}}
+@media(forced-colors:active){.hero-backdrop{display:none}}
+/* Six illustrated heartbeat motifs on a seamless scrolling strip. */
+.signal .trace-run,.signal .leaf-one,.signal .leaf-two,.signal .spores,.signal .signal-grid{animation:none}
+.hero-art.motion-ready .trace-run{animation:trace-drift 14.4s linear infinite}
+.hero-art.motion-ready .leaf-one{animation:leaf-sway 5.14s ease-in-out infinite alternate;transform-origin:0 110px}
+.hero-art.motion-ready .leaf-two{animation:leaf-sway 6.28s ease-in-out infinite alternate-reverse;transform-origin:300px 6px}
+.hero-art.motion-ready .spores{animation:spore-drift 6.86s ease-in-out infinite alternate}
+.hero-art.motion-ready .signal-grid{animation:grid-breathe 6.86s ease-in-out infinite alternate}
+.hero-art.motion-ready:not(.playing) .signal *{animation-play-state:paused}
+@keyframes trace-drift{from{transform:translateX(0)}to{transform:translateX(-630px)}}
+@keyframes leaf-sway{from{transform:rotate(-4deg)}to{transform:rotate(5deg)}}
+@keyframes spore-drift{from{transform:translate(0,3px);opacity:.42}to{transform:translate(3px,-4px);opacity:.88}}
+@keyframes grid-breathe{from{opacity:.54}to{opacity:.96}}
+.art-foot{flex-wrap:wrap}
+.motion-toggle{border:1px solid var(--line);border-radius:2px;background:transparent;color:var(--ink);font:inherit;letter-spacing:inherit;text-transform:inherit;padding:4px 7px}
+.motion-toggle:hover{border-color:var(--accent);color:var(--accent)}
+.motion-toggle:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.contact-email{overflow-wrap:anywhere}
+
+.hero-motes{position:absolute;inset-block:0;left:50%;width:100vw;width:100cqw;transform:translateX(-50%);z-index:-1;pointer-events:none;overflow:hidden;isolation:isolate}
+.hero-motes i{position:absolute;left:var(--x);top:var(--y);width:var(--dot);height:var(--dot);will-change:transform}
+.hero-motes i::before{content:"";display:block;width:100%;height:100%;border-radius:50%;background:radial-gradient(circle,rgb(249 255 222/.95) 0%,rgb(226 251 176/.76) 22%,rgb(184 225 126/.37) 48%,transparent 73%);opacity:.64}
+.hero.motion-ready .hero-motes i{animation:mote-glide var(--time) linear var(--phase) infinite}
+.hero.motion-ready .hero-motes i::before{animation:mote-glow var(--time) ease-in-out var(--phase) infinite}
+.hero.motion-ready:not(.playing) .hero-motes i,.hero.motion-ready:not(.playing) .hero-motes i::before{animation-play-state:paused}
+/* One constant-velocity rise; the separate glow hides the loop reset. */
+@keyframes mote-glide{from{transform:translate3d(0,26px,0)}to{transform:translate3d(var(--drift),-73px,0)}}
+@keyframes mote-glow{0%,5%,95%,100%{opacity:0}27%{opacity:.76}50%{opacity:.96}68%{opacity:.48}80%{opacity:.70}}
+@media(max-width:740px){.hero-motes{bottom:146px}}
+@media(forced-colors:active){.hero-motes{display:none}}
+
+.contact-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.8fr);gap:42px;align-items:center}
+.recruiter-card{background:#172A21;border:1px solid var(--line);border-left:3px solid var(--moss);padding:22px 24px}
+.recruiter-card h3{margin:0 0 10px}
+.recruiter-card p:not(.section-id){max-width:40ch;margin:0 0 14px;color:var(--muted)}
+.recruiter-card a{font-weight:700;font-size:.92rem}
+@media(max-width:740px){.contact-grid{grid-template-columns:1fr;gap:23px}.recruiter-card{padding:18px 19px}}
+</style>
+</head>
+<body><a class="skip" href="#main">Skip to content</a>
+<div class="wrap">
+<header class="topbar">
+<a class="brand" href="#top">rahul<b> / </b>halli</a>
+<nav class="nav" aria-label="Main navigation"><a href="#work">Projects</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+</header>
+<main id="main">
+<div class="hero">
+<!-- Team Cherry’s Hollow Knight, from the supplied Greenpath image. -->
+<div class="hero-backdrop" aria-hidden="true">
+  <svg viewBox="0 0 1763 842" preserveAspectRatio="xMidYMax slice" focusable="false">
+    <image class="greenpath-image" href="greenpath-bench.webp?v=lantern" width="1763" height="842"/>
+  </svg>
+</div><div class="hero-motes" aria-hidden="true">
+  <i style="--x:4%;--y:39%;--dot:9px;--time:17s;--phase:-2s;--drift:-16px"></i>
+  <i style="--x:7%;--y:70%;--dot:19px;--time:22s;--phase:-9s;--drift:14px"></i>
+  <i style="--x:11%;--y:28%;--dot:6px;--time:17s;--phase:-16s;--drift:-16px"></i>
+  <i style="--x:13%;--y:83%;--dot:11px;--time:22s;--phase:-6s;--drift:14px"></i>
+  <i style="--x:17%;--y:48%;--dot:14px;--time:17s;--phase:-13s;--drift:-16px"></i>
+  <i style="--x:21%;--y:74%;--dot:7px;--time:22s;--phase:-3s;--drift:14px"></i>
+  <i style="--x:25%;--y:26%;--dot:13px;--time:17s;--phase:-10s;--drift:-16px"></i>
+  <i style="--x:28%;--y:88%;--dot:20px;--time:22s;--phase:-17s;--drift:14px"></i>
+  <i style="--x:31%;--y:61%;--dot:9px;--time:17s;--phase:-7s;--drift:-16px"></i>
+  <i style="--x:35%;--y:45%;--dot:17px;--time:22s;--phase:-14s;--drift:14px"></i>
+  <i style="--x:38%;--y:79%;--dot:8px;--time:17s;--phase:-4s;--drift:-16px"></i>
+  <i style="--x:41%;--y:26%;--dot:9px;--time:22s;--phase:-11s;--drift:14px"></i>
+  <i style="--x:44%;--y:64%;--dot:12px;--time:17s;--phase:-18s;--drift:-16px"></i>
+  <i style="--x:48%;--y:85%;--dot:22px;--time:22s;--phase:-8s;--drift:14px"></i>
+  <i style="--x:51%;--y:47%;--dot:7px;--time:17s;--phase:-15s;--drift:-16px"></i>
+  <i style="--x:54%;--y:30%;--dot:17px;--time:22s;--phase:-5s;--drift:14px"></i>
+  <i style="--x:57%;--y:66%;--dot:13px;--time:17s;--phase:-12s;--drift:-16px"></i>
+  <i style="--x:61%;--y:88%;--dot:10px;--time:22s;--phase:-2s;--drift:14px"></i>
+  <i style="--x:64%;--y:39%;--dot:18px;--time:17s;--phase:-9s;--drift:-16px"></i>
+  <i style="--x:68%;--y:70%;--dot:7px;--time:22s;--phase:-16s;--drift:14px"></i>
+  <i style="--x:71%;--y:28%;--dot:10px;--time:17s;--phase:-6s;--drift:-16px"></i>
+  <i style="--x:74%;--y:83%;--dot:19px;--time:22s;--phase:-13s;--drift:14px"></i>
+  <i style="--x:78%;--y:47%;--dot:7px;--time:17s;--phase:-3s;--drift:-16px"></i>
+  <i style="--x:83%;--y:72%;--dot:12px;--time:22s;--phase:-10s;--drift:14px"></i>
+  <i style="--x:88%;--y:29%;--dot:18px;--time:17s;--phase:-17s;--drift:-16px"></i>
+  <i style="--x:91%;--y:56%;--dot:10px;--time:22s;--phase:-7s;--drift:14px"></i>
+  <i style="--x:95%;--y:83%;--dot:13px;--time:17s;--phase:-14s;--drift:-16px"></i>
+  <i style="--x:97%;--y:39%;--dot:7px;--time:22s;--phase:-4s;--drift:14px"></i>
+</div>
+<div><p class="mono eyebrow">Computer science student · backend &amp; DevOps</p>
+<h1>Rahul <i>Halli.</i></h1>
+<p class="lede">I like building the stuff behind the button: APIs, background jobs, and things that need to happen in real time. I also turned my Spotify history into a dashboard, because the yearly recap wasn’t enough.</p>
+<div class="links"><a href="#work">See what I’ve built ↓</a><a href="https://github.com/RahulScripts">GitHub ↗</a></div>
+</div>
+<div class="hero-art">
+<div class="art-top mono"><span><i class="light"></i> Desk signal</span><span>RH / 01</span></div>
+<svg class="signal" viewBox="0 0 300 117" role="img" aria-label="Illustrated heartbeat waveform with leaves" focusable="false" xmlns="http://www.w3.org/2000/svg"><defs><pattern id="grid" width="15" height="15" patternUnits="userSpaceOnUse"><path d="M15 0H0V15" stroke="#364D3C" stroke-width="1" fill="none"/></pattern><g id="heartbeat-sequence"><path transform="translate(0 0)" d="M0 59H30l3-11 5 22 10-40 9 37 4-8H105"/><path transform="translate(105 0)" d="M0 59H19l4-5 4 10 5-10 5 23 12-40 8 29 3-7H105"/><path transform="translate(210 0)" d="M0 59H17l3-5 5 5h11l7-22 11 43 4-21h8l4-10 9 20 3-10H105"/><path transform="translate(315 0)" d="M0 59H19l2-12 7 26 6-30 7 29 7-20 7 12 3-5H105"/><path transform="translate(420 0)" d="M0 59H19l3-8 7 18 5-26 8 20 2-11 4 7h10l4-11 8 27 6-35 5 23 3-9 3 5H105"/><path transform="translate(525 0)" d="M0 59H19l4-9 4 9h8l5 16 10-35 5 19h7l3-6 4 6h7l3-6 7 24 4-18H105"/></g></defs>
+<rect class="signal-grid" width="300" height="117" fill="url(#grid)"/><path d="M0 59h300" stroke="#638365" stroke-dasharray="3 5"/>
+<g class="trace-run" fill="none" stroke="#A8C681" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><use href="#heartbeat-sequence"/><use href="#heartbeat-sequence" x="630"/></g><g aria-hidden="true" fill="none" stroke="#719360" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round">
+<path class="leaf-one" d="M0 110C26 105 41 104 69 84M14 107c-6-12-5-21 0-27 6 8 8 16 5 25M25 105c1-13 7-20 16-24-1 11-6 18-15 24M32 115c12-8 23-11 34-9-6 9-17 10-34 9M45 100c2-11 6-16 16-20-2 9-7 15-16 20M78 117c3-8 10-14 17-16-1 7-6 13-11 16"/>
+<path class="leaf-two" d="M300 6c-27 12-51 18-82 16m49-4c8 4 13 8 15 16-11-2-19-6-23-14m22-8c6 3 14 8 17 17-8-1-17-6-22-15m-34 8c7 5 10 10 11 16-10-3-16-8-19-15m7-1c8-7 13-12 14-19-9 3-15 11-17 18m-13 1c-4 7-10 10-18 10 4-7 8-10 14-10"/>
+</g><g class="spores" aria-hidden="true" fill="#A8C681"><circle cx="25" cy="23" r="1.6"/><circle cx="84" cy="23" r="1"/><circle cx="195" cy="13" r="1.5"/><circle cx="271" cy="86" r="1.5"/><circle cx="283" cy="96" r="1"/><circle cx="124" cy="95" r="1.2"/><circle cx="56" cy="37" r=".9"/></g></svg>
+<div class="art-foot mono"><span>Heartbeat / Six patterns</span><button type="button" class="motion-toggle" hidden>Play</button></div>
+</div></div>
+<section class="section" id="work" aria-labelledby="work-title"><div class="section-head"><p class="mono section-id">01 / Work</p><h2 id="work-title">Things I’ve built</h2></div>
+<div class="projects">
+<article class="project"><span class="mono number" aria-hidden="true">01</span><div><h3>AegisScan</h3><p>My final-year team project: an AI-assisted framework for authorized web vulnerability assessments. It combines isolated Docker tools, evidence-grounded LLM analysis, hybrid vector and BM25 retrieval, and evaluation of retrieval quality.</p><span class="mono tags">Python · FastAPI · PostgreSQL · ChromaDB · RAG · Docker</span></div><span class="mono tags">In development</span></article>
+<article class="project"><span class="mono number" aria-hidden="true">02</span><div><h3>SonicPrint</h3><p>A local-only dashboard for Spotify exports. Python cleans up the raw listening history; React turns it into timelines, streaks, and listening patterns.</p><span class="mono tags">Python · React · TypeScript</span></div><a href="https://github.com/RahulScripts/SonicPrint" aria-label="SonicPrint source code on GitHub">Source ↗</a></article>
+<article class="project"><span class="mono number" aria-hidden="true">03</span><div><h3>MarketPlay</h3><p>A TypeScript SDK and CLI I co-built for marketplaces on Algorand. It gives developers a way to create fixed-price listings and handle payments without wiring up every step themselves.</p><span class="mono tags">TypeScript · SDK · CLI</span></div><a href="https://github.com/RahulScripts/MarketPlay" aria-label="MarketPlay source code on GitHub">Source ↗</a></article>
+</div></section>
+<section class="section pair" id="about" aria-labelledby="about-title">
+<div><p class="mono section-id">02 / About</p><h2 id="about-title">What I like working on</h2><p>I’ve worked on backend systems for scheduled messages and payment reminders. I like figuring out where things wait, what happens when a job has to retry, and how to tell when something quietly stopped working.</p><p><strong>Usually reaching for:</strong> Python, FastAPI, PostgreSQL, Redis, Docker, and TypeScript.</p></div>
+<div class="note"><p class="mono section-id">Off the clock</p><h2>That NieR soundtrack, though.</h2><p><cite>NieR:Automata</cite> got me with the music, the ruined world, and that ending. If you know, you know.</p><p><a href="https://github.com/RahulScripts?tab=stars">My GitHub stars ↗</a> are another pretty good record of what I get curious about.</p></div>
+</section>
+<section class="section contact-grid" id="contact" aria-labelledby="contact-title"><div><p class="mono section-id">03 / Contact</p><h2 id="contact-title">Say hi.</h2><p class="lede">I’m open to backend, platform, and DevOps roles. You can reach me by email or LinkedIn.</p><div class="links"><a class="contact-email" href="mailto:hallirahul777@gmail.com">hallirahul777@gmail.com</a><a href="https://www.linkedin.com/in/rahul1106/">LinkedIn ↗</a><a href="https://github.com/RahulScripts">GitHub ↗</a></div></div><aside class="recruiter-card" aria-labelledby="recruiter-title"><p class="mono section-id">For recruiters</p><h3 id="recruiter-title">Backend &amp; DevOps</h3><p>Built scheduled messaging and payment-reminder workflows with FastAPI, Celery, and Redis.</p><a class="resume-link" href="Rahul_Halli_Resume.pdf">View résumé (PDF) ↗</a></aside></section>
+</main><footer class="foot mono"><span>Rahul Halli / <span class="footer-quote">“Rest here. There’s more to explore.”</span></span><a href="#top">Back to top ↑</a></footer>
+</div><script>
+(() => {
+  const card = document.querySelector('.hero-art');
+  const control = document.querySelector('.motion-toggle');
+  const hero = document.querySelector('.hero');
+  const preference = matchMedia('(prefers-reduced-motion: reduce)');
+  const setPlaying = (playing) => {
+    card.classList.toggle('playing', playing);
+    hero.classList.toggle('playing', playing);
+    control.textContent = playing ? 'Pause' : 'Play';
+    control.setAttribute('aria-label', playing ? 'Pause heartbeat and background motion' : 'Play heartbeat and background motion');
+  };
+  setPlaying(!preference.matches);
+  card.classList.add('motion-ready');
+  hero.classList.add('motion-ready');
+  control.hidden = false;
+  control.addEventListener('click', () => setPlaying(!card.classList.contains('playing')));
+  preference.addEventListener('change', (event) => setPlaying(!event.matches));
+})();
+
+(() => {
+  const effects = matchMedia('(any-hover:hover) and (any-pointer:fine) and (prefers-reduced-motion:no-preference) and (forced-colors:none)');
+  const svgNS = 'http://www.w3.org/2000/svg';
+  document.addEventListener('pointerdown', (event) => {
+    if (!effects.matches || event.pointerType !== 'mouse' || event.button !== 0) return;
+    const active = document.querySelectorAll('.nail-slash');
+    if (active.length >= 6) active[0].remove();
+    const effect = document.createElementNS(svgNS, 'svg');
+    effect.setAttribute('class', 'nail-slash');
+    effect.setAttribute('aria-hidden', 'true');
+    effect.setAttribute('focusable', 'false');
+    effect.setAttribute('viewBox', '0 0 64 64');
+    effect.style.transform = 'translate(' + (event.clientX - 23) + 'px,' + (event.clientY - 23) + 'px)';
+    effect.innerHTML = "<g class=\"hilt-pivot\" transform=\"translate(37.5 38.5)\"><g class=\"swing\"><g class=\"arc\" transform=\"rotate(3.8) matrix(0 1 1 0 0 0)\"><path d=\"M-14.9-15.4A21.4 21.4 0 0 0-21 4a19.5 19.5 0 0 1 7.7-18Z\" fill=\"#a8c681\"/><path d=\"M-15-15A21.2 21.2 0 0 0-21 0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linecap=\"round\"/></g><g class=\"blade\" transform=\"translate(-17.5 -18.5)\"><path fill=\"#EDF2DC\" stroke=\"#101E19\" stroke-width=\"1.5\" stroke-linejoin=\"round\" d=\"M3 3l6 2 8 9 2-1 2 2-3 3 3 3-2 2-3-3-2 2-2-2 1-2-9-9z\"/><path d=\"M6 6l9 9\" fill=\"none\" stroke=\"#64844D\" stroke-linecap=\"round\"/></g></g></g>";
+    document.body.append(effect);
+    setTimeout(() => effect.remove(), 430);
+  }, {capture:true, passive:true});
+})();
+</script>
+</body>
+</html>
